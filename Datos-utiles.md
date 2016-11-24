@@ -1,0 +1,1 @@
+Para crear un servidor con Tomcat y Mysql favor revisar la solución de https://www.digitalocean.com/ , son 5 dolares por mes sin embargo en el vídeo de https://www.youtube.com/watch?v=Q5kQmlslOwA dice que regalan 10 dolares para probar 2 meses
