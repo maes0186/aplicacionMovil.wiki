@@ -1,0 +1,1 @@
+Aplicación Inicial para gestionar aplicaciones móviles, con la idea de generar versiones de avances en componentes importantes
