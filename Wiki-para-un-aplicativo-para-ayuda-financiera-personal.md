@@ -1,1 +1,0 @@
-Bienvenido a la wiki de ayuda financiera personal
