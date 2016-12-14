@@ -1,0 +1,1 @@
+> "C:\Users\Mario\AppData\Local\Android\sdk\platform-tools\adb" logcat>
